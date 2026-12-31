@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'contact_row.dart';
 
@@ -22,7 +22,7 @@ class ProfileScreen extends StatelessWidget {
           padding: const EdgeInsets.all(24),
           child: Column(
             children: [
-              const SizedBox(height: 24),
+              const SizedBox(height: 32),
               CircleAvatar(
                 radius: 55,
                 backgroundColor: theme.colorScheme.primaryContainer,
